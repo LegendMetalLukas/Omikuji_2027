@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Legend Metalから新年のご挨拶。仕事始めの運だめしに、おみくじを引いてみてください。">
+<meta property="og:title" content="Legend Metal おみくじ 2027">
+<meta property="og:description" content="Legend Metalから新年のご挨拶。仕事始めの運だめしに、おみくじを引いてみてください。">
+<meta name="theme-color" content="#101B33">
+<link rel="icon" href="icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Legend Metal おみくじ 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: one New Year shrine moment in Legend Metal navy & gold. Greeting on the left, the omikuji box on the right; the drawn slip replaces the box. Honeycomb (catalyst core) texture as the brand detail. Single dark theme by choice. */
+:root{
+  --navy:#101B33; --navy-2:#13254A;
+  --gold:#AC8530; --gold-hi:#C9A456; --btn:#79663B; --paper:#F4EFE3; --ink:#0B1933; --muted:#8E98B0; --vermilion:#B33A2B;
+  --display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{min-height:100%;margin:0}
+body{
+  background:var(--navy) url("pattern.png") repeat;background-size:114px 148px;
+  color:#EEF1F7;font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-left:max(clamp(20px,7vw,120px),env(safe-area-inset-left,0px));padding-right:max(clamp(20px,7vw,120px),env(safe-area-inset-right,0px));padding-block:4vh;
+}
+.wrap{max-width:1240px;margin:0 auto;min-height:92vh;min-height:92svh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+
+.eyebrow{font-size:15px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin:0 0 clamp(14px,3.5vh,40px)}
+h1{font-family:var(--body);font-weight:500;font-size:clamp(36px,min(6.4vw,10vh),96px);line-height:1.0;letter-spacing:.005em;margin:0;color:#FFFFFF;text-wrap:balance}
+h1 .y{color:var(--gold);display:block;font-size:.56em;line-height:1.05;margin-top:.12em}
+.lead{max-width:32em;color:#E6EAF2;font-size:15px;line-height:1.45;margin:clamp(8px,1.6vh,14px) 0}
+.lead-en{max-width:32em;color:var(--muted);font-size:14px;line-height:1.45;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:clamp(18px,4vh,44px)}
+.btn{font:inherit;font-weight:500;font-size:20px;letter-spacing:.01em;border-radius:0;padding:16px 40px;margin:8px;cursor:pointer;border:2px solid var(--gold);outline:2px solid var(--gold);outline-offset:6px;background:var(--btn);color:#FFFFFF;transition:background .15s}
+.btn:hover{background:#8A7543}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline-color:#F2D58C}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn.ghost{background:transparent;color:var(--gold-hi);outline:none;border-color:var(--gold);padding:12px 28px;font-size:16px}
+.hint{font-size:14px;color:var(--muted)}
+.stage{position:relative;min-height:0;display:grid;place-items:center}
+.box-wrap{display:grid;justify-items:center;gap:10px}
+.box{position:relative;width:min(340px,72vw,50vh);transform-origin:50% 90%}
+.box img{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.slot{position:absolute;z-index:2;left:29%;width:26%;top:-30%;height:46.8%;overflow:hidden;pointer-events:none}
+#stick{position:absolute;left:12%;width:76%;bottom:0;height:58%;background:#FBF8F1;border:2px solid #0B1933;border-bottom:none;border-radius:2px 2px 0 0;box-sizing:border-box;transform:translateY(102%)}
+#stick::before{content:"";position:absolute;left:0;right:0;top:0;height:20%;background:#B33A2B}
+.box.shake{animation:shake 1.1s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{
+  0%,100%{transform:rotate(0)}
+  10%{transform:rotate(-9deg) translateY(-4px)} 20%{transform:rotate(8deg)}
+  30%{transform:rotate(-10deg) translateY(-6px)} 40%{transform:rotate(9deg)}
+  50%{transform:rotate(-8deg) translateY(-3px)} 60%{transform:rotate(7deg)}
+  70%{transform:rotate(-5deg)} 80%{transform:rotate(4deg)} 90%{transform:rotate(-2deg)}
+}
+#stick{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+#stick.out{transform:translateY(0)}
+.box-cap{font-family:var(--display);font-size:13px;letter-spacing:.3em;color:var(--gold-hi)}
+
+.slip{width:min(400px,100%);background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden;animation:rise .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{transform:translateY(24px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.slip-top{background:var(--navy-2);color:var(--gold-hi);display:flex;justify-content:space-between;align-items:center;padding:10px 18px;font-size:12px;letter-spacing:.14em;border-bottom:3px double var(--gold)}
+.slip-top .no{font-family:var(--display);font-size:15px;letter-spacing:.2em}
+.slip-body{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;padding:14px 18px 12px}
+.rankcol{display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 10px;border-left:1px solid rgba(11,25,51,.15);border-right:1px solid rgba(11,25,51,.15)}
+.rank{writing-mode:vertical-rl;font-family:var(--display);font-weight:800;font-size:50px;line-height:1;letter-spacing:.08em;color:var(--navy)}
+.rank.top{color:var(--vermilion)}
+.rank-en{font-size:9.5px;letter-spacing:.14em;color:#6B5420;font-weight:700;text-transform:uppercase;text-align:center;max-width:70px;line-height:1.3}
+.msg{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.55;margin:0;text-wrap:balance}
+.msg-en{font-size:13px;color:#4A5672;margin:6px 0 14px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;font-size:13.5px}
+dt{font-family:var(--display);font-weight:800;color:#6B5420;white-space:nowrap}
+dd{margin:0}
+.lucky{display:grid;grid-template-columns:1fr 1fr;border-top:1px dashed rgba(11,25,51,.25);margin:0 20px;padding:8px 0 10px;gap:12px;font-size:13px}
+.lucky span{display:block;font-size:10.5px;letter-spacing:.16em;color:#6B5420;font-weight:700;text-transform:uppercase}
+.seal{width:46px;height:46px;border:2px solid var(--vermilion);color:var(--vermilion);border-radius:6px;display:grid;place-items:center;font-family:var(--display);font-size:13px;line-height:1.05;text-align:center;transform:rotate(-8deg);background:rgba(244,239,227,.6)}
+.slip-foot{padding:0 20px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:11.5px;color:#4A5672}
+.result{display:grid;justify-items:center;gap:14px;width:100%}
+@media (prefers-reduced-motion:reduce){.box.shake,.slip{animation:none}#stick{transition:none}}
+@media (max-width:1100px) and (min-width:641px){body{padding-left:max(5vw,env(safe-area-inset-left));padding-right:max(5vw,env(safe-area-inset-right))}.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}h1{font-size:clamp(30px,6vw,64px)}.lead{font-size:13.5px}.lead-en{font-size:12.5px}.btn{font-size:17px;padding:13px 28px}.hint{font-size:12.5px}.box{width:min(300px,38vw,46vh)}dl{font-size:12.5px}}
+@media (max-width:640px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}.wrap>section:first-child{display:contents}.stage{order:1}.cta{order:2;margin-top:0;justify-content:center}}
+.lang{position:fixed;top:max(16px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right));z-index:5;font-size:13px;letter-spacing:.06em;color:var(--gold-hi);text-decoration:none;border:1px solid rgba(172,133,48,.6);padding:6px 12px}.lang:hover{background:rgba(172,133,48,.15)}
+</style>
+
+</head>
+<body>
+<a class="lang" href="en.html" lang="en">English</a>
+<main class="wrap">
+  <section>
+    <p class="eyebrow">謹賀新年 · 2027</p>
+    <h1>仕事始めの運だめし<span class="y">令和九年 未年</span></h1>
+    <p class="lead">旧年中は大変お世話になりました。仕事始めにあたり、感謝の気持ちを込めてレジェンドメタル特製のおみくじをご用意しました。ボタンを押して、今年の運勢を占ってみてください。</p>
+    <p class="lead-en">Thank you for your support last year. To start the working year, we made a Legend Metal omikuji for you. Press the button to draw your fortune for 2027.</p>
+    <div class="cta">
+      <button class="btn" id="draw" type="button">おみくじを引く</button>
+      <span class="hint" id="hint"></span>
+    </div>
+  </section>
+
+  <section class="stage" aria-live="polite">
+    <div class="box-wrap" id="boxWrap">
+      <div class="box" id="box"><div class="slot" aria-hidden="true"><div id="stick"></div></div><img src="box.webp" alt="おみくじの箱" width="640" height="887"></div>
+    </div>
+    <div class="result" id="result" hidden></div>
+  </section>
+</main>
+
+<script>
+const FORTUNES=[
+  {rank:"大吉",en:"Great blessing",w:15,top:true,
+   msg:"眠っていた価値が、次々と光り出す一年。",msgEn:"A year when hidden value shines, one thing after another.",
+   c:{願望:"思いのほか早く叶う",待人:"便りあり、来る",商売:"利益あり、良き取引に恵まれる",争事:"勝つ、されど驕るな",旅行:"吉、得るもの多し"},
+   item:"金色の小物",color:"金"},
+  {rank:"大吉",en:"Great blessing",w:15,top:true,
+   msg:"満ちる力で、勢いよく駆け出す一年。",msgEn:"Fully charged from day one. Keep the momentum all year.",
+   c:{願望:"動けば叶う",待人:"来る、喜びあり",商売:"力を合わせれば大きく実る",争事:"筋を通せば勝つ",旅行:"遠方ほど吉"},
+   item:"電池",color:"紺"},
+  {rank:"中吉",en:"Middle blessing",w:9,
+   msg:"何ひとつ無駄にならない一年。",msgEn:"A year where nothing goes to waste.",
+   c:{願望:"支度を整えれば叶う",待人:"遅れるが来る",商売:"着実に積み上がる",争事:"話し合いで収まる",旅行:"近場が吉"},
+   item:"アルミ缶",color:"紺"},
+  {rank:"中吉",en:"Middle blessing",w:9,
+   msg:"初心忘るべからず。磨くほどに輝きを増す年。",msgEn:"Never forget your beginner's mind. The more you polish, the brighter you shine.",
+   c:{願望:"努力が実る",待人:"知らせあり",商売:"技と経験が武器となる",争事:"急がず構えて吉",旅行:"学び多し"},
+   item:"磨き布",color:"銀"},
+  {rank:"中吉",en:"Middle blessing",w:9,
+   msg:"言葉を交わすほど、道が開ける一年。",msgEn:"The more you talk, the more doors open.",
+   c:{願望:"人に話せば叶う",待人:"便りの後に来る",商売:"相談が商機を呼ぶ",争事:"誤解解けて和す",旅行:"吉、出会いあり"},
+   item:"万年筆",color:"金"},
+  {rank:"吉",en:"Blessing",w:6,
+   msg:"良きご縁が、巡り巡って戻ってくる。",msgEn:"Good connections come back to you, full circle.",
+   c:{願望:"人の助けで叶う",待人:"紹介より来る",商売:"信頼が次の仕事を呼ぶ",争事:"譲れば吉",旅行:"異なる文化に学びあり"},
+   item:"名刺入れ",color:"朱"},
+  {rank:"吉",en:"Blessing",w:6,
+   msg:"地道な手入れが、長く続く強さになる。",msgEn:"Steady upkeep becomes lasting strength.",
+   c:{願望:"根気よく続ければ叶う",待人:"来る、されど遅し",商売:"変わらぬ品質が評判を呼ぶ",争事:"道理を守れば勝つ",旅行:"安全第一にて吉"},
+   item:"軍手",color:"紺"},
+  {rank:"吉",en:"Blessing",w:6,
+   msg:"違う力が合わさり、新しい形が生まれる。",msgEn:"Different strengths come together into something new.",
+   c:{願望:"仲間と共に叶う",待人:"遠方より来る",商売:"異業種との縁が吉",争事:"互いを認めて収まる",旅行:"海外吉"},
+   item:"世界地図",color:"紫"},
+  {rank:"小吉",en:"Small blessing",w:6,
+   msg:"小さな一歩の積み重ねが、大きな実りに。",msgEn:"Small steps add up to big results.",
+   c:{願望:"少しずつ近づく",待人:"遅し、待て",商売:"責任ある仕事が信頼を生む",争事:"控えめが吉",旅行:"支度を万全に"},
+   item:"手帳",color:"緑"},
+  {rank:"小吉",en:"Small blessing",w:6,
+   msg:"初めの志を胸に、一歩ずつ。",msgEn:"Keep your first intentions close, one step at a time.",
+   c:{願望:"焦らず進めば叶う",待人:"音信あり",商売:"基本に立ち返って吉",争事:"深追いするな",旅行:"慣れた道が吉"},
+   item:"鉛筆",color:"茶"},
+  {rank:"末吉",en:"Future blessing",w:6,
+   msg:"春に向かって、じわじわと上向く。",msgEn:"Slowly but surely rising toward spring.",
+   c:{願望:"秋ごろ叶う兆し",待人:"焦らず待て",商売:"後半に花開く",争事:"時を待て",旅行:"春以降が吉"},
+   item:"温かいお茶",color:"白"},
+  {rank:"末吉",en:"Future blessing",w:6,
+   msg:"冬を越えた木のように、遅れて大きく伸びる。",msgEn:"Like a tree after winter: late, but strong growth.",
+   c:{願望:"年の暮れに叶う",待人:"春過ぎて来る",商売:"仲間を頼れば道あり",争事:"今は退け",旅行:"急ぐな"},
+   item:"小さな鉢植え",color:"桜色"}
+];
+const ORDER=["願望","待人","商売","争事","旅行"];
+const $=id=>document.getElementById(id);
+const kn=n=>{const d="〇一二三四五六七八九";if(n<10)return d[n];const t=Math.floor(n/10),o=n%10;return (t>1?d[t]:"")+"十"+(o?d[o]:"")};
+const pick=()=>{const tot=FORTUNES.reduce((a,f)=>a+f.w,0);let r=Math.random()*tot;for(const f of FORTUNES){if((r-=f.w)<0)return f}return FORTUNES[0]};
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let actx;
+function rattle(){
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+    const now=actx.currentTime;
+    for(let i=0;i<14;i++){
+      const len=0.04, buf=actx.createBuffer(1,actx.sampleRate*len,actx.sampleRate), d=buf.getChannelData(0);
+      for(let j=0;j<d.length;j++)d[j]=(Math.random()*2-1)*Math.pow(1-j/d.length,3);
+      const src=actx.createBufferSource(),f=actx.createBiquadFilter(),g=actx.createGain();
+      src.buffer=buf;f.type="bandpass";f.frequency.value=1800+Math.random()*1400;g.gain.value=0.35;
+      src.connect(f).connect(g).connect(actx.destination);src.start(now+i*0.075+Math.random()*0.02);
+    }
+  }catch(e){}
+}
+const wait=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
+function slipHTML(f,no){
+  const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const rows=ORDER.map(k=>`<dt>${k}</dt><dd>${esc(f.c[k])}</dd>`).join("");
+  return `<article class="slip">
+    <div class="slip-top"><span>2027 · 令和九年</span><span class="no">第${kn(no)}番</span></div>
+    <div class="slip-body">
+      <div class="rankcol"><div class="rank${f.top?" top":""}">${esc(f.rank)}</div><span class="rank-en">${esc(f.en)}</span><span class="seal">レジェ<br>ンド</span></div>
+      <div>
+        <p class="msg">${esc(f.msg)}</p>
+        <p class="msg-en">${esc(f.msgEn)}</p>
+        <dl>${rows}</dl>
+      </div>
+    </div>
+    <div class="lucky"><div><span>Lucky item</span>${esc(f.item)}</div><div><span>Lucky color</span>${esc(f.color)}</div></div>
+    <div class="slip-foot"><span>株式会社Legend金属回収センター</span><span>スクショで保存してね</span></div>
+  </article>`;
+}
+async function draw(){
+  const btn=$("draw");btn.disabled=true;
+  const f=pick(), no=1+Math.floor(Math.random()*64);
+  $("result").hidden=true;$("boxWrap").hidden=false;
+  $("stick").classList.remove("out");
+  rattle();
+  const box=$("box");box.classList.remove("shake");void box.offsetWidth;box.classList.add("shake");
+  await wait(1150);
+  $("stick").classList.add("out");
+  await wait(900);
+  $("boxWrap").hidden=true;
+  const res=$("result");res.innerHTML=slipHTML(f,no);res.hidden=false;
+  btn.disabled=false;btn.textContent="もう一度引く";
+  $("hint").textContent=`${f.rank}が出ました · You drew ${f.en}`;
+}
+$("draw").addEventListener("click",draw);
+</script>
+
+</body>
+</html>
